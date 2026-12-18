@@ -195,3 +195,17 @@ training and engagement.
 
 The complete FIU funding acknowledgement is stored in the footer of both
 language pages. The project code is `FIUF137139-USACH`.
+
+
+## News articles (September 2026)
+
+- Spanish example: `news/ciras-ai.html`; English: `en/news/ciras-ai.html`.
+- Duplicate these plain HTML files for each new article. They reuse the shared CSS; no article-specific CSS is needed.
+- Update the title, description, canonical URL, alternate language links, Open Graph metadata, image, credit and article text. Add a publication date when publishing dated news.
+- In both homepages, duplicate the `<li>` inside `#news .features`, update its thumbnail, title, summary and article links, and place the newest item first.
+- Add each article URL to `sitemap.xml`.
+- The initial article is a generic introduction based on existing site content, with no invented event or publication date.
+
+### Article layout and design conventions
+
+The shared `news-page`, `news-masthead`, `news-header`, and `news-article` classes provide the article layout. Change the `.news-cover` image source and the credit for each story. Keep headings and paragraphs in plain HTML; do not add per-article styles. The cover is decorative behind the title; describe any scientifically meaningful image in the article body. Use spacing and typography for hierarchy; avoid ornamental rules, dashes and arrows. Keep image credits and navigation visible.
